@@ -60,7 +60,6 @@ p{
     justify-content: center; 
     gap: 30px;                
     padding: 30px;
-    background-color: gray;
 }
 .card {
     background-color: #111;
@@ -82,4 +81,9 @@ p{
 }
 .card p {
     font-size: 14px;
+}
+.escala {
+    padding: 40px;
+    text-align: center;
+    color: black;
 }
