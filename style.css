@@ -5,19 +5,9 @@ header{
     justify-content: space-between;
     align-items: center;
     padding: 20px;
-    border: 3px red solid;
+    border: 3px rgb(255, 255, 255) solid;
     border-radius: 10px;
-}
-main{
-    background-color: rgb(0, 0, 0);
-    display: flex;
-    justify-content: space-between;
-    padding: 10px;
-    border: 3px red solid;
-    border-radius: 10px;
-}
-.logo{
-    width: 80px;
+    margin: 8px;
 }
 header ul{
     padding: 20px;
@@ -27,10 +17,21 @@ header h2{
     font-size: 40px;
     align-items: center;
 }
+main{
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border: 3px rgb(255, 255, 255) solid;
+    border-radius: 10px;
+}
+.logo{
+    width: 80px;
+}
 img{
     width: 200px;
     height: 200px;
-    border: 3px red solid;
+    border: 3px rgb(255, 255, 255) solid;
     border-radius: 10px;
 }
 body{
@@ -39,16 +40,32 @@ body{
 }
 footer{
     background-color: rgb(0, 0, 0);
-    display: flex;
-    justify-content: space-between;
     padding: 10px;
-    border: 3px red solid;
+    border: 3px rgb(255, 255, 255) solid;
     border-radius: 10px;
-    text-align: center;
-}
-footer p{
-    font-size: 40px;
+    font-size: 18px;
     text-align: center;
     color: white;
-    
 }
+h4{
+    color: white;
+}
+p{
+    color: white;
+}
+#not1{
+    width: 70px;
+}
+#not2{
+    width: 70px;
+}
+#not3{
+    width: 70px;
+}
+#not4{
+    width: 70px;
+}
+#not5{
+    width: 70px;
+}
+
